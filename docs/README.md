@@ -9,7 +9,8 @@ NHSMM owns probabilistic **HMM, HSMM and neural-NHSMM** model semantics, trainin
 | Mathematical verification and duration | [HSMM mathematics](hsmm-mathematical-contract.md), [Duration tail](duration-tail-contract.md) |
 | Synthetic tests and five-group AWA workspace execution | [Synthetic test ownership](synthetic-test-ownership.md), [Verification and evidence](testing.md) |
 | Operating limits | [Production qualification](production.md) |
-| Historic development and measurements | [Migration history](v3.md), dated reports in [Verification](testing.md) |
+| Active model-core boundary | [V3 contract](v3.md) |
+| Historical research and measurements | [Archive](../archive/README.md) |
 | Package publication | [Release procedure](release.md) |
 
 ## Current ownership and interfaces

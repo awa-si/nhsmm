@@ -76,7 +76,7 @@ semantics are documented in their canonical owners below.
 - [Verification policy and source-bound evidence](docs/testing.md)
 - [CPU qualification and operational limits](docs/production.md)
 - [Release procedure](docs/release.md)
-- [Research hypothesis and evidence boundary](hypothesis.md)
+- [Historical research and verification archive](archive/README.md)
 - [Nautilus validation API](https://github.com/awa-si/nautilus/tree/main/docs/ml-stack/nhsmm/evaluation.md)
 
 Validation documents describe controlled package behavior, not downstream

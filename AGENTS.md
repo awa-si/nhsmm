@@ -35,6 +35,7 @@ role:
 
 source_resolution:
 - current_repository_state: authoritative
+- archive_policy: archive_is_historical_evidence_only|no_active_research_execution_or_package_dependency
 - stale_docs_examples_history_or_generic_hsmm_assumptions: non_authoritative_when_current_code_available
 - domain_contract_helper: docs/agent-domain.md
 - documentation_index: docs/README.md
